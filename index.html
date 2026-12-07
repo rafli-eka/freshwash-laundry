@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FreshWash Laundry - layanan laundry kiloan, satuan, dan express yang bersih, wangi, dan terpercaya.">
+  <meta name="theme-color" content="#0f2747">
+  <title>FreshWash Laundry | Bersih, Wangi, Praktis</title>
+
+  <!-- Tailwind CSS CDN untuk proyek pemula -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: "#0f2747",
+            aqua: "#18b6a4",
+            mist: "#f3f8fb"
+          },
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"]
+          },
+          boxShadow: {
+            soft: "0 18px 50px rgba(15, 39, 71, 0.10)"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white font-sans text-slate-700 antialiased">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Navigasi utama">
+      <a href="#beranda" class="flex items-center gap-2" aria-label="FreshWash Laundry beranda">
+        <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-navy text-xl text-white">✦</span>
+        <span class="text-lg font-extrabold tracking-tight text-navy">FreshWash<span class="text-aqua">.</span></span>
+      </a>
+
+      <div id="menu" class="absolute left-0 top-[72px] hidden w-full border-b border-slate-100 bg-white px-5 py-5 shadow-lg md:static md:block md:w-auto md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+        <div class="flex flex-col gap-4 font-semibold md:flex-row md:items-center md:gap-8">
+          <a class="nav-link" href="#beranda">Beranda</a>
+          <a class="nav-link" href="#layanan">Layanan</a>
+          <a class="nav-link" href="#harga">Harga</a>
+          <a class="nav-link" href="#tentang">Tentang</a>
+          <a class="nav-link" href="#faq">FAQ</a>
+          <a class="rounded-full bg-aqua px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-teal-600" href="#kontak">Pesan Sekarang</a>
+        </div>
+      </div>
+
+      <button id="menuButton" class="rounded-lg border border-slate-200 p-2 text-navy md:hidden" aria-label="Buka menu" aria-expanded="false">
+        <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="beranda" class="hero-pattern overflow-hidden">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 md:py-24 lg:grid-cols-2 lg:px-8">
+        <div class="relative z-10">
+          <span class="inline-flex items-center gap-2 rounded-full border border-aqua/20 bg-white px-4 py-2 text-sm font-bold text-teal-700 shadow-sm">
+            <span class="h-2 w-2 rounded-full bg-aqua"></span> Laundry praktis untuk hari yang lebih ringan
+          </span>
+          <h1 class="mt-6 max-w-xl text-4xl font-extrabold leading-tight tracking-tight text-navy sm:text-5xl lg:text-6xl">
+            Pakaian bersih, wangi, <span class="text-aqua">tanpa ribet.</span>
+          </h1>
+          <p class="mt-6 max-w-lg text-lg leading-8 text-slate-600">
+            Serahkan urusan cucian kepada FreshWash. Kami merawat pakaianmu dengan teliti, tepat waktu, dan harga yang bersahabat.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#kontak" class="rounded-full bg-navy px-7 py-4 text-center font-bold text-white shadow-soft transition hover:-translate-y-1 hover:bg-slate-800">Pesan Laundry <span aria-hidden="true">→</span></a>
+            <a href="#layanan" class="rounded-full border border-slate-300 bg-white px-7 py-4 text-center font-bold text-navy transition hover:border-aqua hover:text-teal-700">Lihat Layanan</a>
+          </div>
+          <div class="mt-10 flex flex-wrap gap-6 text-sm">
+            <div><p class="text-2xl font-extrabold text-navy">4.9/5</p><p class="mt-1 text-slate-500">Kepuasan pelanggan*</p></div>
+            <div class="border-l border-slate-200 pl-6"><p class="text-2xl font-extrabold text-navy">24 Jam</p><p class="mt-1 text-slate-500">Layanan express*</p></div>
+            <div class="border-l border-slate-200 pl-6"><p class="text-2xl font-extrabold text-navy">Rapi</p><p class="mt-1 text-slate-500">Setiap pakaian</p></div>
+          </div>
+          <p class="mt-3 text-xs text-slate-400">*Angka merupakan konten contoh untuk demonstrasi portofolio.</p>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -right-8 -top-8 h-48 w-48 rounded-full bg-aqua/10 blur-2xl"></div>
+          <div class="relative rounded-[2rem] bg-gradient-to-br from-sky-100 to-teal-50 p-4 shadow-soft sm:p-7">
+            <img
+              src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1100&q=85"
+              alt="Pakaian bersih yang sedang dirapikan"
+              class="h-[340px] w-full rounded-[1.5rem] object-cover sm:h-[430px]"
+              onerror="this.style.display='none'; document.getElementById('imageFallback').classList.remove('hidden');"
+            >
+            <div id="imageFallback" class="hidden h-[340px] items-center justify-center rounded-[1.5rem] bg-white text-center text-navy sm:h-[430px]">
+              <div><div class="text-6xl">🧺</div><p class="mt-3 font-bold">FreshWash Laundry</p></div>
+            </div>
+            <div class="absolute -bottom-5 left-0 rounded-2xl bg-white p-4 shadow-soft sm:-left-6">
+              <div class="flex items-center gap-3">
+                <span class="flex h-11 w-11 items-center justify-center rounded-full bg-teal-50 text-2xl">✓</span>
+                <div><p class="font-extrabold text-navy">Bersih & terawat</p><p class="text-xs text-slate-500">Perhatian di setiap proses</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="border-y border-slate-100 bg-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-5 py-8 text-center sm:grid-cols-4 lg:px-8">
+        <div><p class="font-extrabold text-navy">✓</p><p class="mt-1 text-sm font-semibold">Proses higienis</p></div>
+        <div><p class="font-extrabold text-navy">✓</p><p class="mt-1 text-sm font-semibold">Harga transparan</p></div>
+        <div><p class="font-extrabold text-navy">✓</p><p class="mt-1 text-sm font-semibold">Tepat waktu</p></div>
+        <div><p class="font-extrabold text-navy">✓</p><p class="mt-1 text-sm font-semibold">Pakaian terawat</p></div>
+      </div>
+    </section>
+
+    <!-- LAYANAN -->
+    <section id="layanan" class="bg-mist py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="font-bold uppercase tracking-[0.2em] text-teal-700">Layanan kami</p>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">Solusi lengkap untuk pakaianmu</h2>
+          <p class="mt-4 leading-7 text-slate-600">Pilih layanan yang sesuai dengan kebutuhan. Semua dikerjakan dengan teliti agar pakaian siap digunakan kembali.</p>
+        </div>
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <article class="service-card">
+            <div class="service-icon">🧺</div><h3 class="mt-5 text-xl font-extrabold text-navy">Cuci Komplit</h3>
+            <p class="mt-3 leading-7 text-slate-600">Paket cuci, kering, dan setrika agar pakaianmu kembali bersih dan rapi.</p>
+            <a href="#harga" class="mt-5 inline-flex font-bold text-teal-700 hover:text-navy">Lihat harga <span class="ml-2">→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">👔</div><h3 class="mt-5 text-xl font-extrabold text-navy">Setrika Saja</h3>
+            <p class="mt-3 leading-7 text-slate-600">Pakaian kusut jadi lebih rapi, cocok untuk persiapan kerja dan acara penting.</p>
+            <a href="#harga" class="mt-5 inline-flex font-bold text-teal-700 hover:text-navy">Lihat harga <span class="ml-2">→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">⚡</div><h3 class="mt-5 text-xl font-extrabold text-navy">Express</h3>
+            <p class="mt-3 leading-7 text-slate-600">Pilihan untuk kebutuhan mendesak dengan prioritas pengerjaan lebih cepat.</p>
+            <a href="#harga" class="mt-5 inline-flex font-bold text-teal-700 hover:text-navy">Lihat harga <span class="ml-2">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG / KEUNGGULAN -->
+    <section id="tentang" class="py-20">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:px-8">
+        <div class="relative">
+          <div class="rounded-[2rem] bg-teal-50 p-5 sm:p-8">
+            <img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=1000&q=85"
+              alt="Suasana layanan laundry" class="h-[330px] w-full rounded-2xl object-cover"
+              onerror="this.style.display='none';">
+            <div class="mt-5 grid grid-cols-2 gap-3">
+              <div class="rounded-xl bg-white p-4"><p class="text-2xl font-extrabold text-navy">Teliti</p><p class="mt-1 text-sm text-slate-500">Setiap pesanan</p></div>
+              <div class="rounded-xl bg-white p-4"><p class="text-2xl font-extrabold text-navy">Praktis</p><p class="mt-1 text-sm text-slate-500">Pesan via WhatsApp</p></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="font-bold uppercase tracking-[0.2em] text-teal-700">Kenapa FreshWash?</p>
+          <h2 class="mt-3 text-3xl font-extrabold leading-tight text-navy sm:text-4xl">Lebih banyak waktu untuk hal yang penting.</h2>
+          <p class="mt-5 leading-8 text-slate-600">Kami percaya urusan laundry seharusnya mudah. FreshWash hadir untuk membantu aktivitas harianmu dengan layanan yang praktis dan perhatian pada detail.</p>
+          <div class="mt-8 space-y-5">
+            <div class="flex gap-4"><span class="feature-check">✓</span><div><h3 class="font-bold text-navy">Pakaian diproses dengan teliti</h3><p class="mt-1 text-sm leading-6 text-slate-500">Pemisahan dan penanganan pakaian sesuai kebutuhan.</p></div></div>
+            <div class="flex gap-4"><span class="feature-check">✓</span><div><h3 class="font-bold text-navy">Informasi harga jelas</h3><p class="mt-1 text-sm leading-6 text-slate-500">Pelanggan dapat mengetahui estimasi biaya sebelum memesan.</p></div></div>
+            <div class="flex gap-4"><span class="feature-check">✓</span><div><h3 class="font-bold text-navy">Pemesanan mudah</h3><p class="mt-1 text-sm leading-6 text-slate-500">Hubungi admin tanpa perlu membuat akun.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HARGA -->
+    <section id="harga" class="bg-navy py-20 text-white">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="font-bold uppercase tracking-[0.2em] text-teal-300">Daftar harga</p>
+          <h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">Harga sederhana, tanpa kejutan</h2>
+          <p class="mt-4 leading-7 text-slate-300">Contoh daftar harga yang bisa disesuaikan dengan kebutuhan bisnis laundry kamu.</p>
+        </div>
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <article class="price-card">
+            <p class="font-bold text-teal-700">Reguler</p><h3 class="mt-4 text-4xl font-extrabold text-navy">Rp7.000<span class="text-sm font-semibold text-slate-500">/kg</span></h3>
+            <p class="mt-3 text-sm text-slate-500">Estimasi selesai 2–3 hari</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-600"><li>✓ Cuci dan kering</li><li>✓ Pewangi pilihan</li><li>✓ Lipat rapi</li></ul>
+            <a href="#kontak" data-order="Reguler" class="order-link mt-8 block rounded-full bg-navy px-5 py-3 text-center font-bold text-white hover:bg-slate-800">Pilih Paket</a>
+          </article>
+          <article class="price-card relative border-2 border-aqua">
+            <span class="absolute -top-3 right-5 rounded-full bg-aqua px-4 py-1 text-xs font-extrabold text-white">POPULER</span>
+            <p class="font-bold text-teal-700">Komplit</p><h3 class="mt-4 text-4xl font-extrabold text-navy">Rp9.000<span class="text-sm font-semibold text-slate-500">/kg</span></h3>
+            <p class="mt-3 text-sm text-slate-500">Estimasi selesai 2 hari</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-600"><li>✓ Cuci dan kering</li><li>✓ Setrika dan lipat</li><li>✓ Pewangi pilihan</li></ul>
+            <a href="#kontak" data-order="Komplit" class="order-link mt-8 block rounded-full bg-aqua px-5 py-3 text-center font-bold text-white hover:bg-teal-600">Pilih Paket</a>
+          </article>
+          <article class="price-card">
+            <p class="font-bold text-teal-700">Express</p><h3 class="mt-4 text-4xl font-extrabold text-navy">Rp15.000<span class="text-sm font-semibold text-slate-500">/kg</span></h3>
+            <p class="mt-3 text-sm text-slate-500">Estimasi selesai 24 jam</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-600"><li>✓ Prioritas pengerjaan</li><li>✓ Cuci, kering, setrika</li><li>✓ Pewangi pilihan</li></ul>
+            <a href="#kontak" data-order="Express" class="order-link mt-8 block rounded-full bg-navy px-5 py-3 text-center font-bold text-white hover:bg-slate-800">Pilih Paket</a>
+          </article>
+        </div>
+        <p class="mt-6 text-center text-xs text-slate-400">Harga di atas hanya contoh portofolio. Ganti sesuai harga bisnis sebenarnya.</p>
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="bg-mist py-20">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="text-center"><p class="font-bold uppercase tracking-[0.2em] text-teal-700">Cerita pelanggan</p><h2 class="mt-3 text-3xl font-extrabold text-navy sm:text-4xl">Kata mereka tentang FreshWash</h2></div>
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <figure class="testimonial-card"><div class="text-amber-400">★★★★★</div><blockquote class="mt-4 leading-7 text-slate-600">“Pakaian bersih dan wanginya tahan lama. Pesan juga gampang lewat WhatsApp.”</blockquote><figcaption class="mt-6 font-bold text-navy">Nadia P.</figcaption><p class="text-sm text-slate-400">Pelanggan reguler</p></figure>
+          <figure class="testimonial-card"><div class="text-amber-400">★★★★★</div><blockquote class="mt-4 leading-7 text-slate-600">“Hasil setrikanya rapi dan selesai sesuai estimasi. Sangat membantu.”</blockquote><figcaption class="mt-6 font-bold text-navy">Rizky A.</figcaption><p class="text-sm text-slate-400">Pelanggan komplit</p></figure>
+          <figure class="testimonial-card"><div class="text-amber-400">★★★★★</div><blockquote class="mt-4 leading-7 text-slate-600">“Pernah pakai layanan express dan prosesnya praktis. Recommended!”</blockquote><figcaption class="mt-6 font-bold text-navy">Dina S.</figcaption><p class="text-sm text-slate-400">Pelanggan express</p></figure>
+        </div>
+        <p class="mt-5 text-center text-xs text-slate-400">Testimoni di atas adalah contoh fiktif untuk demonstrasi desain. Ganti dengan ulasan asli jika digunakan bisnis.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20">
+      <div class="mx-auto max-w-3xl px-5">
+        <div class="text-center"><p class="font-bold uppercase tracking-[0.2em] text-teal-700">FAQ</p><h2 class="mt-3 text-3xl font-extrabold text-navy sm:text-4xl">Pertanyaan yang sering diajukan</h2></div>
+        <div class="mt-10 space-y-3">
+          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Berapa lama proses laundry?</span><span class="faq-symbol">+</span></button><div class="faq-answer"><p>Waktu pengerjaan bergantung pada paket yang dipilih. Reguler sekitar 2–3 hari, sedangkan express mengikuti ketersediaan layanan.</p></div></div>
+          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Apakah bisa pesan melalui WhatsApp?</span><span class="faq-symbol">+</span></button><div class="faq-answer"><p>Bisa. Klik tombol pesan dan isi informasi pesanan. Kamu akan diarahkan ke WhatsApp admin.</p></div></div>
+          <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Apakah harga bisa berubah?</span><span class="faq-symbol">+</span></button><div class="faq-answer"><p>Harga pada website ini merupakan contoh. Untuk bisnis nyata, sesuaikan dengan daftar harga dan ketentuan toko.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK / CTA -->
+    <section id="kontak" class="bg-gradient-to-br from-teal-50 to-sky-50 py-20">
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 lg:grid-cols-2 lg:px-8">
+        <div><p class="font-bold uppercase tracking-[0.2em] text-teal-700">Hubungi kami</p><h2 class="mt-3 text-3xl font-extrabold leading-tight text-navy sm:text-4xl">Cucian menumpuk? Kami siap membantu.</h2><p class="mt-5 leading-8 text-slate-600">Isi formulir singkat berikut. Pesan akan disiapkan dan dikirim melalui WhatsApp.</p>
+          <div class="mt-7 space-y-3 text-slate-600"><p>📍 Jl. Contoh No. 10, Kota Anda</p><p>🕘 Senin–Sabtu, 08.00–20.00</p><p>📞 08xx-xxxx-xxxx</p></div>
+        </div>
+        <form id="orderForm" class="rounded-3xl bg-white p-6 shadow-soft sm:p-8">
+          <h3 class="text-xl font-extrabold text-navy">Form pemesanan</h3>
+          <label class="form-label" for="customerName">Nama lengkap</label>
+          <input class="form-input" id="customerName" name="name" type="text" placeholder="Masukkan nama kamu" required>
+          <label class="form-label" for="service">Pilih layanan</label>
+          <select class="form-input" id="service" name="service" required>
+            <option value="">Pilih layanan</option><option>Reguler</option><option>Komplit</option><option>Express</option><option>Setrika saja</option>
+          </select>
+          <label class="form-label" for="weight">Perkiraan berat (kg)</label>
+          <input class="form-input" id="weight" name="weight" type="number" min="1" max="100" placeholder="Contoh: 3" required>
+          <label class="form-label" for="notes">Catatan (opsional)</label>
+          <textarea class="form-input min-h-24" id="notes" name="notes" placeholder="Alamat atau catatan tambahan"></textarea>
+          <button class="mt-6 w-full rounded-full bg-aqua px-6 py-4 font-extrabold text-white transition hover:bg-teal-600" type="submit">Kirim Pesanan via WhatsApp →</button>
+          <p id="formMessage" class="mt-3 text-center text-sm text-slate-500" role="status">Pastikan nomor WhatsApp admin sudah diganti di file JavaScript.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy py-10 text-white">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-5 md:flex-row md:items-center lg:px-8">
+      <div><a href="#beranda" class="text-xl font-extrabold">FreshWash<span class="text-aqua">.</span></a><p class="mt-2 text-sm text-slate-300">Bersih, wangi, praktis setiap hari.</p></div>
+      <div class="flex flex-wrap gap-5 text-sm text-slate-300"><a href="#layanan" class="hover:text-white">Layanan</a><a href="#harga" class="hover:text-white">Harga</a><a href="#faq" class="hover:text-white">FAQ</a><a href="#kontak" class="hover:text-white">Kontak</a></div>
+      <p class="text-sm text-slate-400">© <span id="year"></span> FreshWash Laundry. Demo portofolio.</p>
+    </div>
+  </footer>
+
+  <a id="floatingWhatsApp" href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp" class="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-green-500 text-2xl text-white shadow-lg transition hover:scale-110">☏</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
